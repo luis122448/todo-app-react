@@ -17,7 +17,7 @@ A to-do / pending-projects app built as an exercise for the Platzi intro-to-Reac
 - React 18 (Create React App / `react-scripts` 5)
 - React Context and a custom `useLocalStorage` hook
 - Bootstrap 5, react-datepicker, Font Awesome icons
-- GitHub Pages (via the `gh-pages` package) for deployment
+- GitHub Pages, deployed by GitHub Actions
 
 ## Run locally
 
@@ -27,10 +27,9 @@ Requires Node.js 18 or later (tested with Node 22).
 npm install
 npm start        # dev server at http://localhost:3000
 npm run build    # production build in ./build
-npm run deploy   # build and publish ./build to the gh-pages branch
 ```
 
-The live demo is served by GitHub Pages from the `gh-pages` branch.
+Every push to `main` builds the app and deploys it to GitHub Pages through the workflow in `.github/workflows/deploy.yml`.
 
 ## License
 
