@@ -6,13 +6,13 @@ import 'bootstrap/dist/css/bootstrap.css';
 
 function TodoForm() {
     const icons = {
-        "high": <i className="fa-duotone fa-fire"></i>,
-        "medium": <i className="fa-duotone fa-thumbs-up"></i>,
+        "high": <i className="fa-solid fa-fire"></i>,
+        "medium": <i className="fa-solid fa-thumbs-up"></i>,
         "low": <i className="fa-solid fa-temperature-empty"></i>
     };
 
     const icons_curso = {
-        "buscar": <i className="fa-duotone fa-magnifying-glass"></i>,
+        "buscar": <i className="fa-solid fa-magnifying-glass"></i>,
         "html5": <i className="fa-brands fa-html5"></i>,
         "css": <i className="fa-brands fa-css3"></i>,
         "react": <i className="fa-brands fa-react"></i>,
@@ -29,7 +29,7 @@ function TodoForm() {
     const [newPriority, setNewPriority] = React.useState("high");
     const [currentIcon, setCurrentIcon] = React.useState(icons["high"]);
 
-    const [currentIcon_curso, setCurrentIcon_curso] = React.useState(icons["buscar"]);
+    const [currentIcon_curso, setCurrentIcon_curso] = React.useState(icons_curso["buscar"]);
     const [newPriority_curso, setNewPriority_curso] = React.useState("buscar");
 
     const {

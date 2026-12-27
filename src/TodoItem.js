@@ -13,7 +13,7 @@ function TodoItem(props) {
             <p className="item__text">{props.text}</p>
             <p className="item__text"></p>
             <span className="item__delete" onClick={props.onDelete}>
-                <i className="fa-duotone fa-trash-can"></i>
+                <i className="fa-solid fa-trash-can"></i>
             </span>
         </li>
     );

@@ -5,7 +5,7 @@ function TodoLoading() {
         <div className="loading__container">
             <span className="item__check"></span>
             <p className="item__text">Cargando Penditenes ...</p>
-            <span className="item__delete"><i className="fa-duotone fa-trash-can"></i></span>
+            <span className="item__delete"><i className="fa-solid fa-trash-can"></i></span>
         </div>
     );
 }

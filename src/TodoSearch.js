@@ -15,7 +15,7 @@ function TodoSearch() {
                 }}
             >
                 <span className="search__icon">
-                    <i className="fa-regular fa-magnifying-glass"></i>
+                    <i className="fa-solid fa-magnifying-glass"></i>
                 </span>
                 <input 
                     placeholder="buscar ????" 
